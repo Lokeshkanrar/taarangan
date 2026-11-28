@@ -1158,3 +1158,13 @@ nav ul.sub-menu a:hover,nav ul.sub-menu a.active,nav ul.sub-menu a[aria-current=
 @media(prefers-reduced-motion:reduce){
   .menu-btn .bars i,nav ul#nl,.nav-scrim{transition:none!important}
 }
+
+/* ===== Web Developers page: name-only cards (no icon) ===== */
+.wd-row .crew-card{width:auto;min-width:220px;max-width:none;padding:1.5rem 1.8rem;background:rgba(16,12,10,.35);border:1px solid var(--bronze);transition:border-color .35s,transform .4s cubic-bezier(.22,1,.36,1),box-shadow .35s}
+.wd-row .crew-card::before{inset:0}
+.wd-row .crew-card:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,0,0,.5),0 0 24px rgba(200,155,72,.15)}
+.wd-row .crew-name{margin:0 0 .35rem;font-size:1.12rem}
+@media(max-width:560px){
+  .wd-row{flex-direction:column;align-items:center;gap:1rem;margin-top:2rem}
+  .wd-row .crew-card{width:100%;max-width:320px}
+}
